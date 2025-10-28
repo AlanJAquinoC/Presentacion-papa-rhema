@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentación: La Familia Bajo Ataque</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Estilo para la fuente formal */
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-snap-type: x mandatory; /* Habilita el carrusel horizontal */
+            display: flex; 
+            overflow-x: auto; 
+            overflow-y: hidden; 
+            height: 100vh; 
+            width: 100vw; 
+            margin: 0;
+            background-color: #0c4a6e; /* Azul oscuro de fondo */
+        }
+
+        /* Estructura de cada diapositiva */
+        section {
+            scroll-snap-align: start; 
+            flex: 0 0 100vw; 
+            height: 100vh; 
+            width: 100vw; 
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 4rem; /* Reducido padding superior/inferior, mantenido lateral */
+            box-sizing: border-box; 
+            position: relative;
+            box-shadow: none; 
+        }
+
+        /* Paleta de colores */
+        .slide-intro, .slide-outro {
+            background-color: #075985; /* Azul oscuro (blue-900) */
+            color: #f0f9ff; /* Celeste muy claro (sky-100) */
+        }
+
+        .slide-content {
+            background-color: #f0f9ff; /* Celeste claro (sky-100) */
+            color: #082f49; /* Azul muy oscuro (blue-950) */
+            align-items: flex-start; /* Alinea contenido a la izquierda */
+        }
+        
+        /* Estilos de tipografía */
+        h1 {
+            font-size: 3.5rem; /* Aumentado */
+            font-weight: 700;
+            line-height: 1.2;
+            text-align: center;
+        }
+        
+        h2 {
+            font-size: 2.5rem; /* Aumentado */
+            font-weight: 600;
+            margin-bottom: 1.5rem; /* Reducido */
+            color: #0c4a6e; /* Azul (blue-800) */
+            border-bottom: 2px solid #38bdf8; /* Borde celeste (sky-400) */
+            padding-bottom: 0.5rem;
+            width: 100%; /* Asegura que ocupe todo el ancho */
+        }
+
+        h3 {
+            font-size: 1.75rem; /* Aumentado */
+            font-weight: 500;
+            color: #075985; /* Azul (blue-700) */
+            margin-top: 1rem; /* Reducido */
+        }
+        
+        h4 {
+            font-size: 1.5rem; /* Aumentado */
+            font-weight: 500;
+            text-align: center;
+            margin-top: 0.75rem; /* Reducido */
+            color: #0c4a6e;
+        }
+        
+        .slide-intro h1.text-6xl {
+            color: #e0f2fe; /* Color para el título principal en la diapositiva oscura */
+            font-size: 4.5rem; /* Aún más grande para el título principal */
+            line-height: 1.1;
+        }
+        .slide-intro h4 {
+            color: #f0f9ff;
+            font-size: 1.75rem; /* Aumentado para el tema y texto base */
+            margin-top: 2rem; /* Más espacio */
+        }
+
+        ul {
+            list-style-type: disc;
+            margin-left: 2.5rem; /* Reducido */
+            margin-top: 0.75rem; /* Reducido */
+            width: 100%; /* Aprovechar el ancho disponible */
+        }
+
+        li {
+            font-size: 1.35rem; /* Aumentado */
+            margin-bottom: 0.6rem; /* Reducido */
+        }
+        
+        /* Contenedor de imagen para la primera diapositiva */
+        .image-container {
+            width: 80%; /* Ancho de la imagen */
+            max-width: 600px;
+            height: auto;
+            margin-bottom: 2rem; /* Espacio debajo de la imagen */
+            border-radius: 0.75rem; /* Bordes redondeados */
+            overflow: hidden; /* Asegura que la imagen no se salga del contenedor */
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3); /* Sombra para resaltar */
+        }
+        .image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Contador de diapositivas */
+        .slide-counter {
+            position: absolute;
+            bottom: 1.5rem; /* Reducido */
+            right: 1.5rem; /* Reducido */
+            font-size: 1rem;
+            color: #0c4a6e; /* Azul oscuro */
+        }
+        .slide-counter-dark {
+             color: #f0f9ff; /* Celeste claro */
+        }
+
+        /* Estilos para el layout de 2 columnas en diapositivas de contenido */
+        .slide-content .grid {
+            width: 100%;
+            gap: 2rem; /* Espacio entre columnas */
+            margin-top: 1rem; /* Espacio superior */
+        }
+        .slide-content .grid > div {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+        .slide-content .grid ul {
+            margin-left: 1.5rem; /* Indentación de lista dentro de columnas */
+            list-style-type: disc;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Diapositiva 1: Inicio (Combinada y Optimizada con imagen) --><section class="slide-intro">
+        <div class="flex flex-col items-center justify-center h-full w-full max-w-5xl">
+            <h1 class="text-5xl mb-6">Ismael Aquino Canaviri</h1>
+            
+            <!-- Título principal movido a la primera diapositiva --><h1 class="text-6xl text-center">“LA FAMILIA ESTÁ BAJO ATAQUE”</h1>
+        </div>
+        
+        <div class="slide-counter slide-counter-dark">1</div>
+    </section>
+
+    <!-- Diapositiva 2: EL CAMPO DE BATALLA DEL HOGAR --><section class="slide-content">
+        <div class="w-full h-full flex flex-col justify-center">
+            <h2>EL CAMPO DE BATALLA DEL HOGAR</h2>
+            <ul class="mt-4">
+                <li>La realidad del conflicto</li>
+                <li>El origen de la familia (Génesis 2:18-24)</li>
+                <li>El enemigo de la familia (Juan 10:10)</li>
+            </ul>
+        </div>
+        <div class="slide-counter">2</div>
+    </section>
+    
+    <!-- Diapositiva 3: Estrategias del Enemigo --><section class="slide-content">
+        <div class="w-full h-full flex flex-col justify-center">
+            <h2>ESTRATEGIAS DEL ENEMIGO</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+                <div>
+                    <h3>1. El ataque a los roles bíblicos</h3>
+                    <ul>
+                        <li>(Génesis 3:1–6)</li>
+                        <li>Respuesta bíblica: Efesios 5:22–25</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>2. El ataque a los valores morales</h3>
+                    <ul>
+                        <li>(Romanos 1:21–25)</li>
+                        <li>Respuesta bíblica: Deuteronomio 6:6–9</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="slide-counter">3</div>
+    </section>
+
+    <!-- Diapositiva 4: LA DEFENSA ESPIRITUAL --><section class="slide-content">
+        <div class="w-full h-full flex flex-col justify-center">
+            <h2>LA DEFENSA ESPIRITUAL</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+                <div>
+                    <h3>3. El ataque a la comunicación familiar</h3>
+                    <ul>
+                        <li>(Efesios 4:26–32)</li>
+                        <li>Respuesta bíblica: Colosenses 3:12–14</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>4. El ataque espiritual directo</h3>
+                    <ul>
+                        <li>(Efesios 6:12)</li>
+                        <li>Respuesta bíblica: Efesios 6:13–18<br>(La armadura de Dios)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="slide-counter">4</div>
+    </section>
+
+    <!-- Diapositiva 5: Restaurando el Diseño de Dios --><section class="slide-content">
+        <div class="w-full h-full flex flex-col justify-center">
+            <h2>RESTAURANDO EL DISEÑO DE DIOS</h2>
+            <ul class="mt-4">
+                <li>Reconocer el ataque</li>
+                <li>Reafirmar el señorío de Cristo en la familia (Josué 24:15)</li>
+                <li>Rearmar el altar familiar</li>
+                <li>Resistir firmes en la fe (1 Pedro 5:8–10)</li>
+            </ul>
+        </div>
+        <div class="slide-counter">5</div>
+    </section>
+
+    <!-- Diapositiva 6: Cierre --><section class="slide-outro">
+        <h1 class="text-5xl">Gracias</h1>
+        <div class="slide-counter slide-counter-dark">6</div>
+    </section>
+
+</body>
+</html>
